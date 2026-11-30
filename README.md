@@ -1,2 +1,2 @@
 # PortifolioFagundes
-HTML/CSS/JavaScript
+Projetos utilizando HTML,CSS e JavaScript
