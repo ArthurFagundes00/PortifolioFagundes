@@ -44,8 +44,10 @@ linkedin.addEventListener("click", () => {
 
 // GitHub
 
-const github = document.getElementById("contatoGithub");
+const github = document.getElementById("githubProjetos");
 
-github.addEventListener("click", () => {
+github.addEventListener("click", (evento) => {
+    evento.preventDefault();
+
     window.open("https://github.com/ArthurFagundes00", "_blank");
 });
